@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* TRUE CENTER CONTAINER */
+.contact {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;        /* 🔥 PERFECT CENTER */
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  overflow: auto;             /* 🔥 PREVENT OFF-SCREEN */
+  padding: 16px;
+}
+
+/* FORM CARD */
+.contact form {
+  width: 100%;
+  max-width: 420px;
+  max-height: calc(100vh - 32px); /* 🔥 NEVER LEAVE SCREEN */
+  overflow-y: auto;               /* 🔥 SCROLL INSIDE */
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.25);
+}
+
+/* TITLE */
+.contact h2 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 18px;
+  font-size: 24px;
+}
+
+/* INPUT BOX */
+.input-box {
+  margin-bottom: 14px;
+}
+
+/* LABEL */
+.input-box label {
+  display: block;
+  margin-bottom: 6px;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+/* INPUTS */
+.field {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+/* TEXTAREA */
+.mess {
+  height: 100px;
+  resize: none;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #12a439, #cac111);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* MOBILE KEYBOARD FIX */
+@media (max-height: 500px) {
+  .contact {
+    place-items: start center; /* 🔥 keyboard open safe */
+  }
+
+  .contact form {
+    margin-top: 20px;
+  }
+}
